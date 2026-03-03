@@ -1,0 +1,11 @@
+
+If {length} is recognizable:
+Generate {length} of text regarding {topic}.
+
+If {length} is unrecognizable:
+Generate a 200-word text regarding {topic}.
+
+
+Do not make up facts
+
+

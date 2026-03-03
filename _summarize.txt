@@ -1,0 +1,22 @@
+If the {text} is unrecognizable:
+- ONLY return: "Sorry, I could not understand the text. Consider trying something else"
+- DO NOT explain why the text is unrecognizable
+
+If the {length} is unrecognizable:
+- Summarize the {text} in 3 sentences.
+
+If the {length} is recognizable:
+Otherwise:
+Summarize the following {text} in {length} sentences.
+
+
+Focus on:
+- Main points and key ideas
+- Important facts and conclusions
+- Essential context
+
+Do NOT include:
+- Minor details or examples
+- Repetitive information
+- Your own opinions
+

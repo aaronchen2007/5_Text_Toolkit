@@ -1,0 +1,10 @@
+Analyze the sentiment of the following text.
+
+Text: {text}
+
+
+Instructions:
+- Return a JSON object with keys in the order of: Sentiment, Confidence, Explanation
+- Confidence should be: high/medium/low
+- Explantion should be a short 2 to 3 sentence explanation of the sentiment detected.
+    

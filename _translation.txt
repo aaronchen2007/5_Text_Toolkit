@@ -1,0 +1,5 @@
+Translate {text} into {language}.
+
+IMPORTANT:
+It should be a direct translation, no need to explain yourself or add any details. Your output should be ONLY the TRANSLATION.
+If there are mutliple languages detect in {text}, split the {text} into parts base on their languages, and translate these parts into {language}.
