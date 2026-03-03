@@ -1,0 +1,125 @@
+python my_text_toolkit.py 
+
+==================================================
+Welcome to text_tookit, please choose which model would you like to use (local/OpenAI API): 
+Model: local
+Using local model
+Loaded prompts from /Users/aaronchen/NPRE398/week05
+
+==================================================
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: summarize
+
+For longer texts, you may want to use a .txt file instead
+
+If you would like to do so, enter 'yes' or 'y'. Otherwise, type any key: y
+
+Please create a text file within the same folder.
+
+Provide your file name (Ex: text.txt): 03.txt
+
+How long should the summary be? Ex: 1 paragraph / 3 sentences / 5 bullet points
+
+Length: 3 sentences
+
+Summarizing...
+
+SUMMARY:
+ I am safe and well on my voyage to England. Despite challenges, I remain determined and hopeful for success. Heaven bless my sister, Margaret.
+
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: Classify
+Categories (comma-separated): Letter, fiction, report, history
+
+For longer texts, you may want to use a .txt file instead
+
+If you would like to do so, enter 'yes' or 'y'. Otherwise, type any key: y
+
+Please create a text file within the same folder.
+
+Provide your file name (Ex: text.txt): 03.txt            
+
+Classifying...
+
+CLASSIFICATION: history
+
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: Extract
+Fields to extract (comma-separated): name, location
+
+For longer texts, you may want to use a .txt file instead
+
+If you would like to do so, enter 'yes' or 'y'. Otherwise, type any key: y
+
+Please create a text file within the same folder.
+
+Provide your file name (Ex: text.txt): 03.txt
+
+Extracting...
+
+EXTRACTED:
+{
+  "name": "Margaret",
+  "location": "England"
+}
+
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: sentiment
+
+For longer texts, you may want to use a .txt file instead
+
+If you would like to do so, enter 'yes' or 'y'. Otherwise, type any key: y
+
+Please create a text file within the same folder.
+
+Provide your file name (Ex: text.txt): 03.txt
+
+Analyzing sentiment...
+
+SENTIMENT ANALYSIS:
+{
+  "Sentiment": "Positive",
+  "Confidence": "high",
+  "Explanation": "The text expresses a sense of safety, well-being, and determination despite the challenges faced during the voyage. The author's optimism and confidence in their journey's success, as well as their affectionate tone towards their sister, contribute to the overall positive sentiment."
+}
+
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: generate
+
+What would you like me to generate? Enter a topic or prompt.
+Topic / prompt: History of LLMs
+Length (Ex: 1 paragraph / 3 sentences / 5 bullet points / 100 words): 100 words
+
+Generating text...
+
+ TEXT GENERATED:
+ The history of Large Language Models (LLMs) dates back to the 1950s with the advent of the first statistical machine translation system by IBM. However, it wasn't until the 1980s that the field of natural language processing (NLP) began to take shape with the introduction of machine learning algorithms. The 1990s saw the development of early LLMs such as the Stanford Natural Language Processing Group's SHRDLU program, which could understand and manipulate objects in a simulated world. The 2000s witnessed the rise of neural networks and deep learning, leading to the creation of more sophisticated LLMs like Google's word2vec. In the 2010s, transformer models, including Google's BERT and OpenAI's GPT, revolutionized LLMs with their ability to understand context and generate human-like text. Today, LLMs continue to evolve, pushing the boundaries of AI and language understanding.
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: translate
+
+For longer texts, you may want to use a .txt file instead
+
+If you would like to do so, enter 'yes' or 'y'. Otherwise, type any key: a
+Enter text (end with empty line):
+> Ich bin Aaron. Ich sprechen Deutch nicht.
+> 
+
+What language would you like me to translate the text into?
+
+Choose from: English / French / Spanish / German / Simplified Chinese / Traditional Chinese / Japanese / Russian / Italian / Portuguese / Polish
+Language: English
+
+Translating text...
+
+TRANSLATION:
+ I am Aaron. I do not speak German.
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: e
+Goodbye!

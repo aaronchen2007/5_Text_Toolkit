@@ -1,0 +1,50 @@
+Note: the if the user input of length is unrecognizable, then the prompt would automatically be summarize the text in 3 sentences.
+
+python my_text_toolkit.py 
+
+==================================================
+Welcome to text_tookit, please choose which model would you like to use (local/OpenAI API): 
+Model: lafjlekwqjr
+
+ Invalid input, please choose model from: local / OpenAI API
+Model: local
+Using local model
+Loaded prompts from /Users/aaronchen/NPRE398/week05
+
+==================================================
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: afklrewjlq
+Unknown operation. Try: summarize, classify, extract, sentiment, generate,  translate, exit
+
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: summarize
+
+For longer texts, you may want to use a .txt file instead
+
+If you would like to do so, enter 'yes' or 'y'. Otherwise, type any key: y
+
+Please create a text file within the same folder.
+
+Provide your file name (Ex: text.txt): 01.txt
+
+The text is too long. Please provide a shorter text.
+
+Please create a text file within the same folder.
+
+Provide your file name (Ex: text.txt): 03.txt
+
+How long should the summary be? Ex: 1 paragraph / 3 sentences / 5 bullet points
+
+Length: salkfjkwlraejw 
+
+Summarizing...
+
+SUMMARY:
+ The letter assures Margaret of the writer's safety and progress on a voyage from Archangel, with the letter expected to reach England soon. The writer's crew is optimistic despite the icy conditions, having reached a high latitude during summer. No significant incidents have occurred, and the writer promises to remain cautious. The writer expresses hope for success and the possibility of reaching desired shores, inspired by the navigators' past achievements.
+
+
+What would you like me to do? Choose from: Summarize / Classify / Extract / Sentiment / Generate / Translate / exit.
+Operation: e
+Goodbye!
